@@ -25,7 +25,7 @@ void BigIntArray::Input()
 {
 	for (int i = 0; i < Count; i++)
 	{
-		cout << "×èñëî #" << i + 1 << endl;
+		cout << "ï¿½ï¿½ï¿½ï¿½ï¿½ #" << i + 1 << endl;
 		cin >> *(pBigInts + i);
 	}
 
@@ -44,7 +44,7 @@ int BigIntArray::GetCount()
 void BigIntArray::Show()
 {
 	cout << endl;
-	cout << "Âìiñò:" << endl;
+	cout << "ï¿½ï¿½iï¿½ï¿½:" << endl;
 	for (int i = 0; i < Count; i++)
 		cout << *(pBigInts + i) << " ";
 }
@@ -80,4 +80,5 @@ BigInt* BigIntArray::end()
 	}
 
 	return pBigInts + Count;
+	console.log("test")
 }
