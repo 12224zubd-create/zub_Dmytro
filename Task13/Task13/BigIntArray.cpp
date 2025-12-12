@@ -70,6 +70,7 @@ BigInt* BigIntArray::begin()
 	uiPosition = 0;
 
 	return pBigInts;
+	console.log("test-1")
 }
 
 BigInt* BigIntArray::end()
